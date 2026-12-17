@@ -8,14 +8,14 @@ I enjoy building software solutions, solving technical problems and exploring ho
 
 ## 👨‍💻 About Me
 
-- 🎓 Diploma in Information and Communication Technology – Application Development.
-- 💻 Interested in backend and full-stack software development.
-- 🌐 Experienced in developing web applications using ASP.NET Core MVC.
-- 🗄️ Interested in database design, SQL and data management.
-- 🔧 Knowledge of networking fundamentals and IT support.
-- 📚 Committed to continuous learning and professional development.
+-  Diploma in Information and Communication Technology – Application Development.
+-  Interested in backend and full-stack software development.
+-  Experienced in developing web applications using ASP.NET Core MVC.
+-  Interested in database design, SQL and data management.
+-  Knowledge of networking fundamentals and IT support.
+-  Committed to continuous learning and professional development.
 
-## 🛠️ Technical Skills
+##  Technical Skills
 
 **Programming & Web Development**
 - C#
@@ -40,7 +40,7 @@ I enjoy building software solutions, solving technical problems and exploring ho
 - Visual Studio Code
 - Git & GitHub
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 ### Student Marks Management System
 An ASP.NET Core MVC application for managing student assessments, calculating final marks and determining academic results.
@@ -52,7 +52,7 @@ An ASP.NET Core MVC web application featuring user authentication and joke manag
 
 **Technologies:** C#, ASP.NET Core MVC, ASP.NET Core Identity, Entity Framework Core.
 
-## 📖 Currently Learning
+## Currently Learning
 
 - Advanced SQL
 - RESTful API development
@@ -60,7 +60,7 @@ An ASP.NET Core MVC web application featuring user authentication and joke manag
 - Software architecture
 - Data Science and Business Intelligence
 
-## 🎯 Career Interests
+##  Career Interests
 
 - Software Development
 - Backend Development
@@ -68,7 +68,7 @@ An ASP.NET Core MVC web application featuring user authentication and joke manag
 - Database Development
 - IT Support and Systems
 
-## 🤝 Connect With Me
+##  Connect With Me
 
 - GitHub: [@Liza-lise](https://github.com/Liza-lise)
 - LinkedIn: [https://www.linkedin.com/in/lizalise-hlangani-87b4a82a8   ]
