@@ -75,4 +75,4 @@ An ASP.NET Core MVC web application featuring user authentication and joke manag
 
 ---
 
-*Building practical solutions through technology, one project at a time.* 🇿🇦
+*Building practical solutions through technology, one project at a time.* 
