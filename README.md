@@ -6,7 +6,7 @@ I'm an ICT professional based in Durban, South Africa, with a Diploma in Informa
 
 I enjoy building software solutions, solving technical problems and exploring how technology can improve everyday processes. My interests span software development, databases, systems and IT infrastructure.
 
-## 👨‍💻 About Me
+##  About Me
 
 -  Diploma in Information and Communication Technology – Application Development.
 -  Interested in backend and full-stack software development.
